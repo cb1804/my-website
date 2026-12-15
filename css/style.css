@@ -1,0 +1,154 @@
+
+/* BLACK AND BLUE WEBSITE THEME */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #050505;
+    --dark: #0b1120;
+    --card: #111a2e;
+    --blue: #0066ff;
+    --light-blue: #00bfff;
+    --white: #ffffff;
+    --gray: #b8c4d6;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--white);
+    background: var(--black);
+}
+
+/* HEADER */
+header {
+    background: #000000;
+    border-bottom: 1px solid var(--blue);
+}
+
+/* NAVIGATION */
+nav {
+    max-width: 960px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 18px 24px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    color: var(--light-blue);
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 960px;
+    margin: auto;
+    padding: 40px 24px;
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+    color: var(--light-blue);
+}
+
+h1 {
+    font-size: 2.3rem;
+    line-height: 1.2;
+}
+
+/* HERO SECTION */
+.hero {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background: var(--card);
+    color: var(--white);
+    padding: 24px;
+    border: 1px solid #123c80;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: var(--light-blue);
+    box-shadow: 0 0 18px rgba(0, 102, 255, 0.25);
+    transform: translateY(-4px);
+}
+
+/* SMALL HEADINGS */
+.eyebrow {
+    font-weight: bold;
+    color: var(--light-blue);
+}
+
+/* BUTTONS */
+.button {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--blue), var(--light-blue));
+    color: var(--white);
+    padding: 12px 20px;
+    margin: 8px 8px 8px 0;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    text-decoration: none;
+    box-shadow: 0 0 18px var(--blue);
+    transform: translateY(-2px);
+}
+
+/* LINKS */
+a:hover {
+    color: var(--light-blue);
+}
+
+a:focus-visible {
+    outline: 3px solid var(--light-blue);
+    outline-offset: 4px;
+}
+
+/* FOOTER */
+footer {
+    background: #000000;
+    color: var(--gray);
+    padding: 20px 24px;
+    text-align: center;
+    border-top: 1px solid var(--blue);
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 700px) {
+    .hero,
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+}
